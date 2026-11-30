@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANDD Construction &amp; Logistics | Edinburgh &amp; UK Building, Bridge &amp; Renovation</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        andd: {
+                            navy: '#0B3B70',
+                            dark: '#061E3C',
+                            royal: '#134E91',
+                            orange: '#F97316',
+                            orangeHover: '#EA580C',
+                            light: '#F8FAFC'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-andd-orange selection:text-white overflow-x-hidden">
+
+    <!-- ================= TOP UK CONTACT & ACCREDITATION BAR ================= -->
+    <div class="bg-andd-dark text-slate-200 border-b border-white/10 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col lg:flex-row justify-between items-center gap-2">
+            <!-- Left: Edinburgh HQ Address & Live Dispatch -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-1.5">
+                <span class="inline-flex items-center gap-1.5 text-slate-300">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-andd-orange shrink-0"></i>
+                    <span>16/5 Caledonian Road, Edinburgh, EH11 2DF, United Kingdom</span>
+                </span>
+                <span class="hidden sm:inline-flex items-center gap-1.5 text-emerald-400 font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span>24/7 UK Fleet &amp; Emergency Dispatch</span>
+                </span>
+            </div>
+
+            <!-- Right: Clickable UK Mobile & Email ID -->
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 font-medium">
+                <a href="tel:+44740726594" class="inline-flex items-center gap-1.5 text-white hover:text-andd-orange transition-colors">
+                    <i data-lucide="phone-call" class="w-3.5 h-3.5 text-andd-orange"></i>
+                    <span>+44 7407 26594 (0740726594)</span>
+                </a>
+                <span class="text-white/20 hidden sm:inline">|</span>
+                <a href="mailto:anandhidiya@gmail.com" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-andd-orange transition-colors">
+                    <i data-lucide="mail" class="w-3.5 h-3.5 text-andd-orange"></i>
+                    <span>anandhidiya@gmail.com</span>
+                </a>
+                <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded bg-andd-orange/20 border border-andd-orange/40 text-andd-orange font-extrabold text-[10px] tracking-wider uppercase">
+                    £ GBP UK
+                </span>
+                <span class="hidden xl:inline-flex items-center px-2.5 py-0.5 rounded bg-white/10 border border-white/15 text-slate-200 font-semibold text-[10px] tracking-wider">
+                    Companies House Sub: <strong class="text-white font-mono ml-1">1120-705373</strong>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= STICKY GLASSMORPHIC NAVIGATION HEADER ================= -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-lg border-b border-slate-200/90 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo (Cleanly Framed) -->
+                <a href="#home" class="flex items-center gap-3.5 group focus:outline-none">
+                    <div class="relative w-16 h-14 rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white flex items-center justify-center p-1 group-hover:border-andd-orange group-hover:shadow-md transition-all">
+                        <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" 
+                             onerror="this.onerror=null; this.src='Gemini_Generated_Image_ahj69aahj69aahj6.jpg'; this.onerror=function(){this.src='watermarked_img_13081023607397873024.jpg';}" 
+                             alt="ANDD Construction & Logistics Official Logo" 
+                             class="w-full h-full object-contain">
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-display text-2xl font-black tracking-tight text-andd-navy leading-none">ANDD</span>
+                            <span class="px-1.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wider bg-andd-navy/10 text-andd-navy rounded">UK</span>
+                        </div>
+                        <span class="text-[11px] font-bold tracking-widest text-andd-orange uppercase mt-1">Construction &amp; Logistics</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-6">
+                    <a href="#home" class="text-sm font-semibold text-slate-700 hover:text-andd-orange transition-colors">Home</a>
+                    <a href="#services" class="text-sm font-semibold text-slate-700 hover:text-andd-orange transition-colors">Services</a>
+                    <a href="#consultation" class="text-sm font-semibold text-slate-700 hover:text-andd-orange transition-colors">Consultation</a>
+                    <a href="#projects" class="text-sm font-semibold text-slate-700 hover:text-andd-orange transition-colors">Projects</a>
+                    <a href="#about" class="text-sm font-semibold text-slate-700 hover:text-andd-orange transition-colors">About</a>
+                    <a href="#quote-section" class="text-sm font-semibold text-slate-700 hover:text-andd-orange transition-colors">Get a Quote</a>
+                </nav>
+
+                <!-- Action Buttons (Login & Get a Quote) -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button onclick="openLoginModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold text-andd-navy border-2 border-andd-navy/20 hover:border-andd-navy hover:bg-andd-navy/5 transition-all cursor-pointer">
+                        <i data-lucide="shield-user" class="w-4 h-4 text-andd-orange"></i>
+                        <span>Client / Site Login</span>
+                    </button>
+                    <a href="#quote-section" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-andd-orange to-orange-600 hover:from-andd-orangeHover hover:to-orange-700 shadow-md shadow-orange-500/25 hover:shadow-lg transition-all">
+                        <span>Get a Free Quote</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-3 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Open Navigation Menu">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2.5 shadow-2xl">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100">Home</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100">Services</a>
+            <a href="#projects" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100">UK Projects</a>
+            <a href="#consultation" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100">Client Consultation</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-base font-semibold text-slate-800 hover:bg-slate-100">About Us</a>
+            <div class="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
+                <button onclick="toggleMobileMenu(); openLoginModal();" class="w-full flex justify-center items-center gap-2 px-4 py-3 rounded-xl text-sm font-bold text-andd-navy border-2 border-andd-navy">
+                    <i data-lucide="shield-user" class="w-4 h-4 text-andd-orange"></i>
+                    <span>Client / Site Login</span>
+                </button>
+                <a href="#quote-section" onclick="toggleMobileMenu()" class="w-full flex justify-center items-center gap-2 px-4 py-3 rounded-xl text-sm font-bold text-white bg-andd-orange">
+                    <span>Get a Free Quote (£ GBP)</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= CINEMATIC HERO SECTION WITH CONTINUOUS SLIDESHOW ================= -->
+    <section id="home" class="relative min-h-[680px] lg:min-h-[780px] flex items-center overflow-hidden bg-andd-dark"
+             onmouseenter="pauseSlideTimer()" onmouseleave="resumeSlideTimer()">
+        
+        <!-- Dynamic Background Image Slideshow Container -->
+        <div id="hero-slideshow" class="absolute inset-0 z-0">
+            <!-- Slide 1: Bridge & Civil Engineering Infrastructure -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100" data-caption="Bridge & Civil Engineering Infrastructure across the UK">
+                <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=1920&q=85" 
+                     onerror="this.src='https://placehold.co/1920x1080/0B3B70/FFFFFF?text=ANDD+UK+Bridge+Engineering'"
+                     alt="Large-scale bridge construction and civil engineering infrastructure" 
+                     class="w-full h-full object-cover object-center scale-105 transition-transform duration-[8000ms] ease-linear">
+            </div>
+            <!-- Slide 2: Custom House Building & Residential Architecture -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0" data-caption="Bespoke House Building & Scottish Residential Developments">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=85" 
+                     onerror="this.src='https://placehold.co/1920x1080/0B3B70/FFFFFF?text=ANDD+UK+House+Building'"
+                     alt="Modern house building architecture and residential construction" 
+                     class="w-full h-full object-cover object-center transition-transform duration-[8000ms] ease-linear">
+            </div>
+            <!-- Slide 3: Engineers & Project Managers Speaking with Customer On-Site -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0" data-caption="On-Site Client Consultations & Architectural Blueprint Reviews">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=85" 
+                     onerror="this.src='https://placehold.co/1920x1080/0B3B70/FFFFFF?text=ANDD+Client+Consultation'"
+                     alt="ANDD civil engineers speaking with customer on site" 
+                     class="w-full h-full object-cover object-center transition-transform duration-[8000ms] ease-linear">
+            </div>
+            <!-- Slide 4: Complete House Renovation & Remodeling -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0" data-caption="Complete House Renovation, Extensions & Structural Modernisation">
+                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1920&q=85" 
+                     onerror="this.src='https://placehold.co/1920x1080/0B3B70/FFFFFF?text=ANDD+House+Renovation'"
+                     alt="Residential house renovation and structural interior remodeling" 
+                     class="w-full h-full object-cover object-center transition-transform duration-[8000ms] ease-linear">
+            </div>
+            <!-- Slide 5: Heavy Construction Logistics & Freight Transport -->
+            <div class="hero-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0" data-caption="24/7 UK Construction Logistics, Heavy Haulage & Site Supply">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=85" 
+                     onerror="this.src='https://placehold.co/1920x1080/0B3B70/FFFFFF?text=ANDD+Construction+Logistics'"
+                     alt="Heavy freight transport and construction supply chain logistics" 
+                     class="w-full h-full object-cover object-center transition-transform duration-[8000ms] ease-linear">
+            </div>
+        </div>
+
+        <!-- Deep Navy Gradient Overlay for Executive Readability -->
+        <div class="absolute inset-0 z-10 bg-gradient-to-r from-andd-dark/95 via-andd-navy/85 to-andd-dark/60"></div>
+
+        <!-- Artistic Blended ANDD Logo Watermark in Hero Background -->
+        <div class="absolute right-[-3%] bottom-[-5%] z-10 pointer-events-none opacity-20 mix-blend-screen hidden sm:block">
+            <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" 
+                 onerror="this.style.display='none'"
+                 alt="ANDD Brand Watermark" 
+                 class="w-[460px] lg:w-[600px] h-auto rounded-3xl object-contain filter drop-shadow-[0_0_35px_rgba(249,115,22,0.35)]">
+        </div>
+
+        <!-- Hero Foreground Content -->
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Headlines, Copy & Slideshow Controls -->
+                <div class="lg:col-span-7 xl:col-span-8 space-y-6">
+                    <!-- Live Slideshow Status Pill -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-semibold shadow-sm">
+                        <span class="w-2.5 h-2.5 rounded-full bg-andd-orange animate-ping"></span>
+                        <span id="slide-caption-text">Bridge &amp; Civil Engineering Infrastructure across the UK</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
+                        Engineering Britain’s Homes, Bridges &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-andd-orange to-amber-400">Heavy Logistics.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg lg:text-xl text-slate-200 max-w-2xl leading-relaxed font-normal">
+                        Headquartered in <strong class="text-white font-semibold">Edinburgh, Scotland</strong>, <strong class="text-white font-semibold">ANDD Construction &amp; Logistics</strong> integrates bespoke house building, structural renovations, and civil bridge engineering with a dedicated UK heavy freight fleet—delivering certainty from groundbreak to handover.
+                    </p>
+
+                    <!-- Dual CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                        <a href="#quote-section" class="inline-flex justify-center items-center gap-2.5 px-7 py-4 rounded-xl text-base font-bold text-white bg-gradient-to-r from-andd-orange to-orange-600 hover:from-andd-orangeHover hover:to-orange-700 shadow-xl shadow-orange-600/30 transition-all transform hover:-translate-y-0.5">
+                            <span>Get a Free Quote (£)</span>
+                            <i data-lucide="file-text" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#services" class="inline-flex justify-center items-center gap-2.5 px-7 py-4 rounded-xl text-base font-bold text-white bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 transition-all">
+                            <span>Explore Services</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Slideshow Progress Bars & Manual Navigation -->
+                    <div class="pt-6 flex flex-wrap items-center gap-4">
+                        <div class="flex items-center gap-2" id="slide-indicators">
+                            <button onclick="goToSlide(0)" class="slide-dot w-9 h-2 rounded-full bg-andd-orange transition-all cursor-pointer" aria-label="Bridge Engineering Slide"></button>
+                            <button onclick="goToSlide(1)" class="slide-dot w-3 h-2 rounded-full bg-white/40 hover:bg-white/75 transition-all cursor-pointer" aria-label="House Building Slide"></button>
+                            <button onclick="goToSlide(2)" class="slide-dot w-3 h-2 rounded-full bg-white/40 hover:bg-white/75 transition-all cursor-pointer" aria-label="Client Consultation Slide"></button>
+                            <button onclick="goToSlide(3)" class="slide-dot w-3 h-2 rounded-full bg-white/40 hover:bg-white/75 transition-all cursor-pointer" aria-label="House Renovation Slide"></button>
+                            <button onclick="goToSlide(4)" class="slide-dot w-3 h-2 rounded-full bg-white/40 hover:bg-white/75 transition-all cursor-pointer" aria-label="Construction Logistics Slide"></button>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="prevSlide()" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 transition-colors cursor-pointer" aria-label="Previous Image">
+                                <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                            </button>
+                            <button onclick="nextSlide()" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 transition-colors cursor-pointer" aria-label="Next Image">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                        <span class="text-xs text-slate-300 hidden sm:inline">Hover to pause slideshow</span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Elevated Interactive Hero Brand Shield Card -->
+                <div class="lg:col-span-5 xl:col-span-4 flex justify-center lg:justify-end">
+                    <div class="relative w-full max-w-sm animate-float">
+                        <!-- Glowing Amber/Orange Aura Behind Card -->
+                        <div class="absolute -inset-1 bg-gradient-to-tr from-andd-orange via-amber-400 to-andd-royal rounded-[2rem] blur-md opacity-70"></div>
+                        
+                        <div class="relative bg-white/95 backdrop-blur-xl p-6 sm:p-7 rounded-[1.85rem] shadow-2xl border-2 border-andd-orange/40 text-center space-y-5">
+                            <!-- Floating UK Trust Pill -->
+                            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-andd-navy text-white text-[11px] font-bold uppercase tracking-wider shadow">
+                                <i data-lucide="award" class="w-3.5 h-3.5 text-andd-orange"></i>
+                                <span>Edinburgh &amp; UK Accredited</span>
+                            </div>
+
+                            <!-- Prominent Official Logo Frame -->
+                            <div class="w-full h-48 mx-auto rounded-2xl overflow-hidden shadow-inner border border-slate-200/80 bg-slate-50 flex items-center justify-center p-2">
+                                <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" 
+                                     onerror="this.onerror=null; this.src='Gemini_Generated_Image_ahj69aahj69aahj6.jpg'; this.onerror=function(){this.src='https://placehold.co/400x260/0B3B70/FFFFFF?text=ANDD+UK';}"
+                                     alt="ANDD Construction & Logistics Official Emblem" 
+                                     class="w-full h-full object-contain">
+                            </div>
+
+                            <div>
+                                <h3 class="font-display text-lg font-extrabold text-andd-navy">Integrated Build &amp; UK Supply</h3>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                    16/5 Caledonian Road, Edinburgh, EH11 2DF • Nationwide Civil Engineering, Residential Builds &amp; Heavy Freight.
+                                </p>
+                            </div>
+
+                            <!-- UK Accreditations Grid -->
+                            <div class="grid grid-cols-2 gap-2 pt-3 border-t border-slate-200 text-left">
+                                <div class="flex items-center gap-1.5 text-[11px] font-bold text-slate-700 bg-slate-100/80 px-2.5 py-1.5 rounded-lg">
+                                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-andd-orange shrink-0"></i>
+                                    <span>CHAS Accredited</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 text-[11px] font-bold text-slate-700 bg-slate-100/80 px-2.5 py-1.5 rounded-lg">
+                                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-andd-orange shrink-0"></i>
+                                    <span>Constructionline Gold</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 text-[11px] font-bold text-slate-700 bg-slate-100/80 px-2.5 py-1.5 rounded-lg">
+                                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-andd-orange shrink-0"></i>
+                                    <span>ISO 9001 Quality</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 text-[11px] font-bold text-slate-700 bg-slate-100/80 px-2.5 py-1.5 rounded-lg">
+                                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-andd-orange shrink-0"></i>
+                                    <span>£10M Liability Cover</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TRUST METRICS STRIP & QUICK ESTIMATOR BAR ================= -->
+    <section class="bg-white border-b border-slate-200 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-y md:divide-y-0 md:divide-x divide-slate-200">
+                <div class="p-2">
+                    <div class="font-display text-3xl sm:text-4xl font-black text-andd-navy">250+</div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mt-1">UK Homes Built &amp; Renovated</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-display text-3xl sm:text-4xl font-black text-andd-orange">45+</div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mt-1">Bridges &amp; Civil Spans</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-display text-3xl sm:text-4xl font-black text-andd-navy">99.4%</div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mt-1">On-Time Fleet Delivery</div>
+                </div>
+                <div class="p-2">
+                    <div class="font-display text-3xl sm:text-4xl font-black text-andd-orange">£10M</div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mt-1">UK Liability Insurance</div>
+                </div>
+            </div>
+
+            <!-- Interactive Instant £ GBP Guide Price Estimator Bar -->
+            <div class="mt-8 pt-7 border-t border-slate-100">
+                <div class="bg-slate-900 rounded-2xl p-5 sm:p-6 text-white flex flex-col lg:flex-row items-center justify-between gap-5 shadow-lg">
+                    <div class="flex items-center gap-3.5 text-center sm:text-left">
+                        <div class="w-12 h-12 rounded-xl bg-andd-orange/20 border border-andd-orange/40 flex items-center justify-center shrink-0">
+                            <i data-lucide="calculator" class="w-6 h-6 text-andd-orange"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-base sm:text-lg">Quick UK Project Guide Estimator (£ GBP)</h3>
+                            <p class="text-xs text-slate-300">Select a service and scale to preview indicative UK guide rates before requesting a formal tender.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto">
+                        <select id="calc-service" onchange="updateGuideEstimate()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-sm text-white focus:outline-none focus:ring-2 focus:ring-andd-orange">
+                            <option value="house">Custom House Building</option>
+                            <option value="bridge">Bridge &amp; Civil Span</option>
+                            <option value="renovation">House Renovation</option>
+                            <option value="logistics">Heavy Logistics &amp; Haulage</option>
+                        </select>
+                        <select id="calc-scale" onchange="updateGuideEstimate()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-sm text-white focus:outline-none focus:ring-2 focus:ring-andd-orange">
+                            <option value="standard">Standard Scope</option>
+                            <option value="medium">Large / Multi-Phase</option>
+                            <option value="commercial">Major Civil / Commercial</option>
+                        </select>
+                        <div class="px-4 py-2.5 rounded-xl bg-andd-navy border border-andd-royal text-center min-w-[175px]">
+                            <span class="block text-[10px] uppercase tracking-wider text-slate-300">Indicative Guide</span>
+                            <span id="calc-output" class="font-display font-extrabold text-sm sm:text-base text-andd-orange">£185,000 – £340,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CORE SERVICES SECTION ================= -->
+    <section id="services" class="relative py-20 lg:py-28 bg-slate-50 overflow-hidden">
+        <!-- Subtle Artistic Logo Watermark -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
+            <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" onerror="this.style.display='none'" alt="" class="w-[780px] max-w-none object-contain">
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-andd-navy/10 text-andd-navy text-xs font-extrabold uppercase tracking-widest mb-3">
+                    Our Core UK Capabilities
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-andd-navy tracking-tight">
+                    Complete Construction &amp; Logistics Solutions
+                </h2>
+                <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+                    From residential developments across Edinburgh and the Lothians to major structural bridge spans and nationwide heavy haulage, ANDD delivers single-point accountability.
+                </p>
+            </div>
+
+            <!-- 4 Service Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Service 1: Custom House Building -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" 
+                             onerror="this.src='https://placehold.co/900x500/0B3B70/FFFFFF?text=Custom+House+Building+UK'"
+                             alt="Custom House Building in Edinburgh and UK" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-andd-navy text-white text-xs font-bold px-3.5 py-1.5 rounded-xl shadow-md flex items-center gap-1.5">
+                            <i data-lucide="home" class="w-4 h-4 text-andd-orange"></i>
+                            <span>Residential New Builds</span>
+                        </div>
+                        <div class="absolute bottom-4 right-4 bg-white/95 backdrop-blur text-andd-navy text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                            NHBC &amp; Scottish Building Standards
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-display text-2xl font-extrabold text-andd-navy group-hover:text-andd-orange transition-colors">
+                                Custom House Building
+                            </h3>
+                            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Turnkey residential construction from groundworks and deep foundations to timber/masonry superstructures, traditional slate or modern roofing, and high-specification interiors built to exceed Scottish &amp; UK thermal regulations.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Full turnkey foundation-to-roof house construction</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> High-efficiency insulation, heat pumps &amp; smart wiring</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <a href="#quote-section" onclick="preselectService('House Building')" class="inline-flex items-center gap-2 text-sm font-bold text-andd-navy hover:text-andd-orange transition-colors">
+                                <span>Request House Building Quote (£)</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2: Bridge & Civil Construction -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=85" 
+                             onerror="this.src='https://placehold.co/900x500/0B3B70/FFFFFF?text=Bridge+%26+Civil+Construction'"
+                             alt="Bridge Construction and Civil Engineering UK" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-andd-navy text-white text-xs font-bold px-3.5 py-1.5 rounded-xl shadow-md flex items-center gap-1.5">
+                            <i data-lucide="landmark" class="w-4 h-4 text-andd-orange"></i>
+                            <span>Civil Infrastructure</span>
+                        </div>
+                        <div class="absolute bottom-4 right-4 bg-white/95 backdrop-blur text-andd-navy text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                            Eurocode &amp; UK Highway Spec
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-display text-2xl font-extrabold text-andd-navy group-hover:text-andd-orange transition-colors">
+                                Bridge &amp; Civil Construction
+                            </h3>
+                            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Heavy civil engineering for road bridges, rail overpasses, pedestrian footbridges, reinforced concrete abutments, and structural steel girders. Engineered for challenging Scottish river crossings, piling works, and strict load compliance.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Reinforced concrete spans, piling &amp; structural steelwork</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Bridge strengthening, deck refurbishment &amp; drainage</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <a href="#quote-section" onclick="preselectService('Bridge Construction')" class="inline-flex items-center gap-2 text-sm font-bold text-andd-navy hover:text-andd-orange transition-colors">
+                                <span>Request Bridge Infrastructure Quote (£)</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3: House Renovation & Remodeling -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503174971373-b1f69850bded?auto=format&fit=crop&w=900&q=85" 
+                             onerror="this.src='https://placehold.co/900x500/0B3B70/FFFFFF?text=House+Renovation+%26+Remodeling'"
+                             alt="House Renovation and Structural Remodeling Edinburgh" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-andd-navy text-white text-xs font-bold px-3.5 py-1.5 rounded-xl shadow-md flex items-center gap-1.5">
+                            <i data-lucide="hammer" class="w-4 h-4 text-andd-orange"></i>
+                            <span>Extensions &amp; Refurbishment</span>
+                        </div>
+                        <div class="absolute bottom-4 right-4 bg-white/95 backdrop-blur text-andd-navy text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                            Period &amp; Modern Properties
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-display text-2xl font-extrabold text-andd-navy group-hover:text-andd-orange transition-colors">
+                                House Renovation &amp; Remodeling
+                            </h3>
+                            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Transform Edinburgh tenements, period townhouses, and suburban homes with structural rear extensions, attic/loft conversions, load-bearing steel beam insertions, bespoke kitchens, and full mechanical &amp; electrical modernisation.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Structural alterations, extensions &amp; loft conversions</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Full interior strip-out, rewiring, plumbing &amp; stonework</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <a href="#quote-section" onclick="preselectService('House Renovation')" class="inline-flex items-center gap-2 text-sm font-bold text-andd-navy hover:text-andd-orange transition-colors">
+                                <span>Request Renovation Quote (£)</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4: Construction Logistics & Freight -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=900&q=85" 
+                             onerror="this.src='https://placehold.co/900x500/0B3B70/FFFFFF?text=UK+Construction+Logistics'"
+                             alt="Construction Logistics and Heavy Fleet Transport UK" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-andd-orange text-white text-xs font-bold px-3.5 py-1.5 rounded-xl shadow-md flex items-center gap-1.5">
+                            <i data-lucide="truck" class="w-4 h-4 text-white"></i>
+                            <span>UK Supply Chain &amp; Fleet</span>
+                        </div>
+                        <div class="absolute bottom-4 right-4 bg-white/95 backdrop-blur text-andd-navy text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                            FORS &amp; GPS Tracked Fleet
+                        </div>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-display text-2xl font-extrabold text-andd-navy group-hover:text-andd-orange transition-colors">
+                                Construction Logistics &amp; Freight
+                            </h3>
+                            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                                Synchronised heavy haulage and site logistics across Scotland and the UK. We transport abnormal loads, structural steel girders, precast bridge beams, plant machinery, and bulk aggregates just-in-time to eliminate site bottlenecks.
+                            </p>
+                            <ul class="mt-4 space-y-2 text-sm text-slate-700 font-medium">
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Heavy plant haulage, HIAB crane trucks &amp; abnormal loads</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-andd-orange shrink-0"></i> Live GPS fleet tracking &amp; scheduled site consolidation</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <a href="#quote-section" onclick="preselectService('Construction Logistics')" class="inline-flex items-center gap-2 text-sm font-bold text-andd-navy hover:text-andd-orange transition-colors">
+                                <span>Request Logistics &amp; Haulage Quote (£)</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CLIENT CONSULTATION & COLLABORATION SECTION ================= -->
+    <section id="consultation" class="py-20 lg:py-28 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Image: Speaking with Customer On-Site Reviewing Blueprints -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-slate-100">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=85" 
+                             onerror="this.src='https://placehold.co/1000x750/0B3B70/FFFFFF?text=On-Site+Client+Consultation'"
+                             alt="ANDD Project Manager speaking with customer and reviewing architectural blueprints on site" 
+                             class="w-full h-[430px] sm:h-[510px] object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-andd-dark/85 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-12 h-12 rounded-xl bg-andd-orange flex items-center justify-center shrink-0 shadow-lg">
+                                    <i data-lucide="users" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="font-display font-bold text-lg leading-tight">Direct Face-to-Face Client Partnership</p>
+                                    <p class="text-xs sm:text-sm text-slate-200">On-site consultations in Edinburgh &amp; across the UK at every project milestone</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Detailed Text Content & 3-Step Workflow -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="inline-block px-3.5 py-1.5 rounded-full bg-andd-orange/15 text-andd-orange text-xs font-extrabold uppercase tracking-widest">
+                        Transparent UK Client Workflow
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-black text-andd-navy tracking-tight leading-tight">
+                        We Listen First, Engineer Precisely, and Deliver Together.
+                    </h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        Every successful build or logistics operation starts with an open, honest conversation. Our chartered engineers, quantity surveyors, and transport planners meet directly with you—either on-site or at our <strong class="text-andd-navy">Caledonian Road office in Edinburgh</strong>—to review architectural drawings, planning warrants, and delivery schedules.
+                    </p>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        With 24/7 access to the <strong class="text-andd-navy">ANDD Live Client Portal</strong>, you can monitor weekly build milestones, inspect quality-assurance sign-offs, and track heavy material deliveries in real time. Every stage is backed by UK Building Warrant support, structural engineer sign-offs, and transparent £ GBP cost tracking.
+                    </p>
+
+                    <!-- Expanded Client Consultation Highlights -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1 text-xs sm:text-sm">
+                        <div class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-andd-navy/5 border border-andd-navy/10">
+                            <i data-lucide="compass" class="w-4 h-4 text-andd-orange shrink-0 mt-0.5"></i>
+                            <div>
+                                <span class="font-bold text-andd-navy block">Planning &amp; Building Warrants</span>
+                                <span class="text-slate-600 text-xs">Guidance across Edinburgh &amp; UK local authorities.</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-2.5 p-3.5 rounded-2xl bg-andd-navy/5 border border-andd-navy/10">
+                            <i data-lucide="clipboard-check" class="w-4 h-4 text-andd-orange shrink-0 mt-0.5"></i>
+                            <div>
+                                <span class="font-bold text-andd-navy block">Weekly Milestone &amp; Fleet Reports</span>
+                                <span class="text-slate-600 text-xs">Photo logs, structural checks &amp; delivery ETAs.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3-Step Client Process -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-andd-orange/50 transition-colors">
+                            <span class="text-xs font-black text-andd-orange uppercase">Step 01</span>
+                            <h4 class="font-display font-bold text-andd-navy mt-1">Edinburgh &amp; On-Site Consultation</h4>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Face-to-face site survey, structural feasibility &amp; blueprint review.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-andd-orange/50 transition-colors">
+                            <span class="text-xs font-black text-andd-orange uppercase">Step 02</span>
+                            <h4 class="font-display font-bold text-andd-navy mt-1">Itemised £ GBP Quote</h4>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Fixed-schedule tender in Pounds Sterling with zero hidden extras.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-andd-orange/50 transition-colors">
+                            <span class="text-xs font-black text-andd-orange uppercase">Step 03</span>
+                            <h4 class="font-display font-bold text-andd-navy mt-1">Live Portal Tracking &amp; Delivery</h4>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Synchronised fleet logistics, precision build &amp; warranted handover.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED UK PROJECTS SHOWCASE ================= -->
+    <section id="projects" class="py-20 lg:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="inline-block px-3.5 py-1.5 rounded-full bg-andd-navy/10 text-andd-navy text-xs font-extrabold uppercase tracking-widest mb-3">
+                        Proven UK Track Record
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-black text-andd-navy tracking-tight">
+                        Featured UK Construction &amp; Logistics Projects
+                    </h2>
+                </div>
+                <a href="#quote-section" class="inline-flex items-center gap-2 text-sm font-bold text-andd-orange hover:text-andd-orangeHover">
+                    <span>Discuss Your Upcoming Project</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.src='https://placehold.co/700x450/0B3B70/FFFFFF?text=Edinburgh+New+Build'"
+                             alt="Edinburgh Residential New Build" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-andd-navy/90 text-white text-[11px] font-bold">Edinburgh, EH12</span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-andd-orange">House Building</span>
+                        <h3 class="font-display font-bold text-lg text-andd-navy mt-1">Edinburgh Residential New Build</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">4-bedroom contemporary stone &amp; timber detached residence with triple glazing and air-source heating (£480,000).</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.src='https://placehold.co/700x450/0B3B70/FFFFFF?text=Forth+Valley+Footbridge'"
+                             alt="Forth Valley Steel & Concrete Footbridge" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-andd-navy/90 text-white text-[11px] font-bold">Forth Valley, Scotland</span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-andd-orange">Bridge Engineering</span>
+                        <h3 class="font-display font-bold text-lg text-andd-navy mt-1">Forth Valley Steel &amp; Concrete Footbridge</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">42-metre structural steel truss span with reinforced concrete abutments and heavy crane installation (£1.15M).</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.src='https://placehold.co/700x450/0B3B70/FFFFFF?text=Georgian+Townhouse+EH11'"
+                             alt="Georgian Townhouse Renovation EH11" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-andd-navy/90 text-white text-[11px] font-bold">Edinburgh, EH11</span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-andd-orange">House Renovation</span>
+                        <h3 class="font-display font-bold text-lg text-andd-navy mt-1">Georgian Townhouse Renovation EH11</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Full structural refurbishment, sandstone restoration, open-plan steel knock-through and bespoke kitchen (£210,000).</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all group">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=80" 
+                             onerror="this.src='https://placehold.co/700x450/0B3B70/FFFFFF?text=National+Freight+Corridor'"
+                             alt="National Heavy Freight Corridor" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-andd-orange text-white text-[11px] font-bold">M8 / A1 UK Corridor</span>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-andd-orange">Heavy Logistics</span>
+                        <h3 class="font-display font-bold text-lg text-andd-navy mt-1">National Heavy Freight Corridor</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Multi-month abnormal load transport of precast bridge girders and structural steelwork across Scotland &amp; Northern England.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT US & BRAND SHIELD STORY ================= -->
+    <section id="about" class="relative py-20 lg:py-24 bg-andd-navy text-white overflow-hidden">
+        <!-- Blended Logo Watermark Texture -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-10 mix-blend-screen">
+            <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" onerror="this.style.display='none'" alt="" class="w-[700px] object-contain">
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="inline-block px-3.5 py-1.5 rounded-full bg-white/10 text-andd-orange text-xs font-extrabold uppercase tracking-widest">
+                        About ANDD Construction &amp; Logistics
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-black tracking-tight">
+                        Built on Scottish Engineering Integrity &amp; Nationwide Logistics Precision.
+                    </h2>
+                    <p class="text-slate-200 text-base sm:text-lg leading-relaxed">
+                        Operating from <strong class="text-white">16/5 Caledonian Road, Edinburgh, EH11 2DF</strong>, <strong class="text-white">ANDD Construction &amp; Logistics</strong> was founded to eliminate the costly disconnect between civil contractors and heavy material hauliers.
+                    </p>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Every element of the <strong class="text-white">ANDD Shield Emblem</strong> represents our commitment to your project: the <span class="text-andd-orange font-semibold">protective crest</span> stands for UK health, safety, and structural compliance; the <span class="text-andd-orange font-semibold">house and suspension bridge</span> embody our residential and civil mastery; and the <span class="text-andd-orange font-semibold">upward logistics arrow</span> guarantees punctual fleet delivery across Britain.
+                    </p>
+                    <div class="pt-3 flex flex-wrap gap-3">
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2.5 rounded-xl border border-white/15">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-andd-orange"></i>
+                            <span class="text-sm font-semibold">CHAS &amp; Constructionline Gold</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2.5 rounded-xl border border-white/15">
+                            <i data-lucide="award" class="w-5 h-5 text-andd-orange"></i>
+                            <span class="text-sm font-semibold">ISO 9001 &amp; £10M Insured</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2.5 rounded-xl border border-white/15">
+                            <i data-lucide="file-check-2" class="w-5 h-5 text-andd-orange"></i>
+                            <span class="text-sm font-semibold">Companies House Sub: <strong class="font-mono text-andd-orange">1120-705373</strong></span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/10 px-4 py-2.5 rounded-xl border border-white/15">
+                            <i data-lucide="clock" class="w-5 h-5 text-andd-orange"></i>
+                            <span class="text-sm font-semibold">Guaranteed Milestone Schedules</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="bg-white p-6 rounded-3xl shadow-2xl border-2 border-andd-orange/40 max-w-sm w-full">
+                        <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" 
+                             onerror="this.onerror=null; this.src='Gemini_Generated_Image_ahj69aahj69aahj6.jpg';"
+                             alt="ANDD Official Shield Logo" 
+                             class="w-full h-56 object-contain rounded-2xl">
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-center">
+                            <p class="text-xs font-extrabold uppercase tracking-widest text-andd-navy">ANDD Construction &amp; Logistics</p>
+                            <p class="text-[11px] text-slate-500 mt-0.5">Edinburgh • Scotland • United Kingdom</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= INTERACTIVE 'GET A FREE QUOTE' SECTION (£ GBP) ================= -->
+    <section id="quote-section" class="py-20 lg:py-28 bg-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- Left Edinburgh HQ & Contact Info Sidebar -->
+                    <div class="lg:col-span-5 bg-andd-dark text-white p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                        <div class="relative z-10 space-y-6">
+                            <span class="inline-block px-3.5 py-1 rounded-full bg-andd-orange text-white text-xs font-extrabold uppercase tracking-wider">
+                                Fast UK Tender &amp; Estimate
+                            </span>
+                            <h2 class="font-display text-3xl font-black leading-tight">
+                                Get a Customised Project Quote (£)
+                            </h2>
+                            <p class="text-slate-300 text-sm leading-relaxed">
+                                Share your plans for a new house build, bridge engineering span, residential renovation, or heavy freight requirement. Our Edinburgh estimating team responds within 24 hours.
+                            </p>
+
+                            <div class="space-y-4 pt-4 border-t border-white/15 text-sm">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                        <i data-lucide="map-pin" class="w-4 h-4 text-andd-orange"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Edinburgh Head Office</p>
+                                        <p class="text-slate-300 text-xs mt-0.5 leading-relaxed">16/5 Caledonian Road,<br>Edinburgh, EH11 2DF, United Kingdom</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                        <i data-lucide="phone-call" class="w-4 h-4 text-andd-orange"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Direct UK Mobile &amp; Dispatch</p>
+                                        <a href="tel:+44740726594" class="text-slate-200 hover:text-andd-orange text-xs font-semibold transition-colors block mt-0.5">
+                                            +44 7407 26594 (0740726594)
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                        <i data-lucide="mail" class="w-4 h-4 text-andd-orange"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Direct Email &amp; Tenders</p>
+                                        <a href="mailto:anandhidiya@gmail.com" class="text-andd-orange hover:text-amber-300 text-xs font-semibold block mt-0.5 transition-colors break-all">
+                                            anandhidiya@gmail.com
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                        <i data-lucide="mail" class="w-4 h-4 text-andd-orange"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Quotes &amp; General Enquiries</p>
+                                        <a href="mailto:quotes@anddconstruction.co.uk" class="text-slate-200 hover:text-andd-orange text-xs block mt-0.5 transition-colors">
+                                            quotes@anddconstruction.co.uk
+                                        </a>
+                                        <a href="mailto:info@anddconstruction.co.uk" class="text-slate-400 hover:text-andd-orange text-xs block transition-colors">
+                                            info@anddconstruction.co.uk
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                        <i data-lucide="clock" class="w-4 h-4 text-andd-orange"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Operating Hours</p>
+                                        <p class="text-slate-300 text-xs mt-0.5">Mon–Fri: 07:30 – 18:00 | Sat: 08:30 – 14:00<br><span class="text-andd-orange font-semibold">Logistics Dispatch: 24/7 UK Coverage</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Subtle Logo Accent -->
+                        <div class="relative z-10 pt-8 mt-8 border-t border-white/10 flex items-center gap-3">
+                            <div class="w-12 h-10 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+                                <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" onerror="this.style.display='none'" alt="ANDD" class="w-full h-full object-contain">
+                            </div>
+                            <span class="text-xs text-slate-300 font-medium">ANDD Construction &amp; Logistics Ltd • Edinburgh</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Interactive Quote Form -->
+                    <div class="lg:col-span-7 p-8 sm:p-10">
+                        <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                                    <input type="text" id="client-name" required placeholder="e.g. Alistair MacLeod" 
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition">
+                                </div>
+                                <div>
+                                    <label for="client-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address *</label>
+                                    <input type="email" id="client-email" required placeholder="alistair@company.co.uk" 
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">UK Mobile / Telephone *</label>
+                                    <input type="tel" id="client-phone" required placeholder="+44 7407 26594" 
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition">
+                                </div>
+                                <div>
+                                    <label for="service-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Service Required *</label>
+                                    <select id="service-type" required 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition">
+                                        <option value="House Building">Custom House Building (New Build)</option>
+                                        <option value="Bridge Construction">Bridge &amp; Civil Construction</option>
+                                        <option value="House Renovation">House Renovation &amp; Remodeling</option>
+                                        <option value="Construction Logistics">Construction Logistics &amp; Freight</option>
+                                        <option value="Full Package">Combined Construction + UK Logistics</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="project-location" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">UK Town / City &amp; Postcode *</label>
+                                    <input type="text" id="project-location" required placeholder="e.g. Edinburgh, EH11 2DF" 
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition">
+                                </div>
+                                <div>
+                                    <label for="estimated-budget" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Estimated Budget (£ GBP)</label>
+                                    <select id="estimated-budget" 
+                                            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition">
+                                        <option value="Under £50,000">Under £50,000</option>
+                                        <option value="£50,000 – £250,000">£50,000 – £250,000</option>
+                                        <option value="£250,000 – £1,000,000">£250,000 – £1,000,000</option>
+                                        <option value="£1,000,000+ (Commercial / Civil)">£1,000,000+ (Commercial / Civil)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="project-details" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Project Scope &amp; Timeline Details *</label>
+                                <textarea id="project-details" rows="3" required placeholder="Describe your architectural plans, site postcode, bridge span specifications, renovation scope, or heavy haulage requirements..." 
+                                          class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-orange focus:border-transparent transition"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-andd-orange to-orange-600 hover:from-andd-orangeHover hover:to-orange-700 text-white font-bold text-base shadow-lg shadow-orange-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                                <span>Submit UK Quote Request</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+
+                        <!-- Submission Confirmation Screen (Hidden by default) -->
+                        <div id="quote-confirmation" class="hidden text-center py-10 space-y-4">
+                            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                                <i data-lucide="check-circle" class="w-9 h-9"></i>
+                            </div>
+                            <h3 class="font-display text-2xl font-black text-andd-navy">UK Tender &amp; Quote Request Logged!</h3>
+                            <p class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+                                Thank you, <span id="confirm-name" class="font-bold text-andd-navy"></span>. Our Edinburgh <span id="confirm-service" class="font-bold text-andd-orange"></span> engineering &amp; logistics team has registered your enquiry under Reference <span id="confirm-ref" class="font-mono font-bold text-andd-navy bg-slate-100 px-2 py-0.5 rounded"></span> and will call you on your UK number within 24 hours.
+                            </p>
+                            <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-xl bg-slate-100 border border-slate-200 text-xs text-slate-700">
+                                <span class="font-semibold text-andd-navy">ANDD Construction &amp; Logistics</span>
+                                <span class="text-slate-400">•</span>
+                                <span>Companies House Submission No.: <strong class="font-mono text-andd-navy">1120-705373</strong></span>
+                            </div>
+                            <p class="text-xs text-slate-500">
+                                Urgent enquiry? Call our Edinburgh desk directly on <a href="tel:+44740726594" class="font-bold text-andd-navy underline">+44 7407 26594</a>.
+                            </p>
+                            <button onclick="resetQuoteForm()" class="mt-4 px-6 py-2.5 rounded-xl bg-andd-navy text-white text-sm font-bold hover:bg-andd-dark transition cursor-pointer">
+                                Submit Another Enquiry
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WORLD-CLASS DARK NAVY FOOTER ================= -->
+    <footer class="bg-andd-dark text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                
+                <!-- Brand Column -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-14 h-12 rounded-xl bg-white p-1 flex items-center justify-center shrink-0">
+                            <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" 
+                                 onerror="this.onerror=null; this.src='Gemini_Generated_Image_ahj69aahj69aahj6.jpg';"
+                                 alt="ANDD Logo" 
+                                 class="w-full h-full object-contain">
+                        </div>
+                        <div>
+                            <span class="block font-display text-xl font-black text-white leading-none">ANDD</span>
+                            <span class="block text-[10px] font-bold text-andd-orange uppercase tracking-widest mt-1">Construction &amp; Logistics</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Building | Bridge | Renovation | Logistics. Trusted across Edinburgh, Scotland, and the United Kingdom for resilient civil engineering, bespoke homes, and 24/7 heavy freight.
+                    </p>
+                </div>
+
+                <!-- Services Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">UK Services</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-andd-orange transition-colors">Custom House Building</a></li>
+                        <li><a href="#services" class="hover:text-andd-orange transition-colors">Bridge &amp; Civil Engineering</a></li>
+                        <li><a href="#services" class="hover:text-andd-orange transition-colors">House Renovation &amp; Remodeling</a></li>
+                        <li><a href="#services" class="hover:text-andd-orange transition-colors">Construction Freight &amp; Logistics</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company & Portals -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Company &amp; Portals</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-andd-orange transition-colors">Home</a></li>
+                        <li><a href="#projects" class="hover:text-andd-orange transition-colors">Featured UK Projects</a></li>
+                        <li><a href="#consultation" class="hover:text-andd-orange transition-colors">Client Consultation</a></li>
+                        <li><a href="#quote-section" class="hover:text-andd-orange transition-colors">Get a Free Quote (£)</a></li>
+                        <li><button onclick="openLoginModal()" class="hover:text-andd-orange transition-colors cursor-pointer">Client &amp; Site Staff Login</button></li>
+                    </ul>
+                </div>
+
+                <!-- Edinburgh Headquarters & Direct Contact -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Edinburgh Headquarters</h4>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-andd-orange shrink-0 mt-1"></i>
+                            <span>16/5 Caledonian Road,<br>Edinburgh, EH11 2DF,<br>United Kingdom</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="phone-call" class="w-4 h-4 text-andd-orange shrink-0"></i>
+                            <a href="tel:+44740726594" class="hover:text-andd-orange font-semibold transition-colors">+44 7407 26594 (0740726594)</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="mail" class="w-4 h-4 text-andd-orange shrink-0"></i>
+                            <a href="mailto:anandhidiya@gmail.com" class="hover:text-andd-orange font-semibold transition-colors break-all">anandhidiya@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 ANDD Construction &amp; Logistics. Registered in Scotland, UK • Companies House Submission No. <span class="font-mono text-slate-200 font-semibold">1120-705373</span>. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#home" class="hover:text-white transition">Privacy Policy (UK GDPR)</a>
+                    <a href="#home" class="hover:text-white transition">Health &amp; Safety Policy</a>
+                    <a href="#home" class="hover:text-white transition">Terms of Business</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= FLOATING QUICK-CALL BUTTON (MOBILE & DESKTOP) ================= -->
+    <a href="tel:+44740726594" 
+       class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-andd-navy hover:bg-andd-orange text-white font-bold text-xs sm:text-sm shadow-2xl border-2 border-white/20 transition-all transform hover:scale-105"
+       aria-label="Call ANDD UK Dispatch">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+        <i data-lucide="phone-call" class="w-4 h-4 text-andd-orange group-hover:text-white"></i>
+        <span>Call +44 7407 26594</span>
+    </a>
+
+    <!-- ================= INTERACTIVE CLIENT & SITE MANAGER LOGIN MODAL ================= -->
+    <div id="login-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-andd-dark/80 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full overflow-hidden border border-slate-200">
+            <!-- Modal Header -->
+            <div class="bg-andd-navy p-6 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-10 rounded-lg bg-white p-1 flex items-center justify-center">
+                        <img src="Gemini_Generated_Image_ahj69aahj69aahj6_2.jpg" onerror="this.style.display='none'" alt="ANDD" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <h3 class="font-display font-extrabold text-lg leading-none">ANDD UK Portal Login</h3>
+                        <p class="text-xs text-slate-300 mt-1">Track UK builds, drawings &amp; live fleet deliveries</p>
+                    </div>
+                </div>
+                <button onclick="closeLoginModal()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition cursor-pointer" aria-label="Close Login Modal">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 sm:p-8">
+                <!-- Role Switcher Tabs -->
+                <div class="grid grid-cols-2 gap-2 p-1 bg-slate-100 rounded-xl mb-6">
+                    <button type="button" id="tab-client" onclick="switchLoginRole('Property / Project Client')" class="py-2.5 px-2 text-xs font-bold rounded-lg bg-white text-andd-navy shadow-sm transition cursor-pointer">
+                        Property / Project Client
+                    </button>
+                    <button type="button" id="tab-manager" onclick="switchLoginRole('Site & Logistics Staff')" class="py-2.5 px-2 text-xs font-bold rounded-lg text-slate-500 hover:text-slate-800 transition cursor-pointer">
+                        Site &amp; Logistics Staff
+                    </button>
+                </div>
+
+                <form id="login-form" onsubmit="handleLoginSubmit(event)" class="space-y-4">
+                    <div>
+                        <label for="login-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email or UK Project ID</label>
+                        <input type="text" id="login-email" required placeholder="client@company.co.uk or ANDD-EH11" 
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-navy">
+                    </div>
+                    <div>
+                        <label for="login-password" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Password</label>
+                        <input type="password" id="login-password" required placeholder="••••••••" 
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-andd-navy">
+                    </div>
+                    <div class="flex items-center justify-between text-xs">
+                        <label class="flex items-center gap-2 text-slate-600 cursor-pointer">
+                            <input type="checkbox" class="rounded text-andd-orange focus:ring-andd-orange">
+                            <span>Keep me signed in</span>
+                        </label>
+                        <a href="#quote-section" onclick="closeLoginModal()" class="font-semibold text-andd-orange hover:underline">Need access? Request Quote</a>
+                    </div>
+
+                    <div id="login-status-msg" class="hidden p-3.5 rounded-xl text-xs font-semibold bg-blue-50 text-andd-navy border border-blue-200 leading-relaxed"></div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-andd-navy hover:bg-andd-dark text-white font-bold text-sm shadow-md transition cursor-pointer">
+                        Sign In as <span id="login-role-label">Property / Project Client</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= JAVASCRIPT FOR SLIDESHOW, ESTIMATOR & PORTALS ================= -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // ---------------- 1. CONTINUOUS HERO IMAGE SLIDESHOW (4s INTERVAL + PAUSE ON HOVER) ----------------
+        const slides = document.querySelectorAll('.hero-slide');
+        const dots = document.querySelectorAll('.slide-dot');
+        const captionText = document.getElementById('slide-caption-text');
+        let currentSlide = 0;
+        let slideInterval;
+        let isPaused = false;
+
+        function showSlide(index) {
+            if (index >= slides.length) currentSlide = 0;
+            else if (index < 0) currentSlide = slides.length - 1;
+            else currentSlide = index;
+
+            slides.forEach((slide, i) => {
+                const img = slide.querySelector('img');
+                if (i === currentSlide) {
+                    slide.classList.remove('opacity-0');
+                    slide.classList.add('opacity-100');
+                    if (img) img.classList.add('scale-105');
+                } else {
+                    slide.classList.remove('opacity-100');
+                    slide.classList.add('opacity-0');
+                    if (img) img.classList.remove('scale-105');
+                }
+            });
+
+            if (captionText && slides[currentSlide]) {
+                captionText.textContent = slides[currentSlide].getAttribute('data-caption');
+            }
+
+            dots.forEach((dot, i) => {
+                if (i === currentSlide) {
+                    dot.classList.remove('w-3', 'bg-white/40');
+                    dot.classList.add('w-9', 'bg-andd-orange');
+                } else {
+                    dot.classList.remove('w-9', 'bg-andd-orange');
+                    dot.classList.add('w-3', 'bg-white/40');
+                }
+            });
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+            resetSlideTimer();
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+            resetSlideTimer();
+        }
+
+        function goToSlide(index) {
+            showSlide(index);
+            resetSlideTimer();
+        }
+
+        function startSlideTimer() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(() => {
+                if (!isPaused) {
+                    showSlide(currentSlide + 1);
+                }
+            }, 4000);
+        }
+
+        function resetSlideTimer() {
+            startSlideTimer();
+        }
+
+        function pauseSlideTimer() {
+            isPaused = true;
+        }
+
+        function resumeSlideTimer() {
+            isPaused = false;
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            startSlideTimer();
+        });
+
+        // ---------------- 2. INTERACTIVE £ GBP GUIDE PRICE ESTIMATOR ----------------
+        function updateGuideEstimate() {
+            const service = document.getElementById('calc-service').value;
+            const scale = document.getElementById('calc-scale').value;
+            const output = document.getElementById('calc-output');
+
+            const rates = {
+                house: {
+                    standard: '£185,000 – £340,000',
+                    medium: '£340,000 – £650,000',
+                    commercial: '£650,000 – £1.8M+'
+                },
+                bridge: {
+                    standard: '£250,000 – £600,000',
+                    medium: '£600,000 – £1.5M',
+                    commercial: '£1.5M – £5.0M+'
+                },
+                renovation: {
+                    standard: '£35,000 – £95,000',
+                    medium: '£95,000 – £240,000',
+                    commercial: '£240,000 – £600,000+'
+                },
+                logistics: {
+                    standard: '£1,200 – £4,500 / load',
+                    medium: '£4,500 – £18,000 / contract',
+                    commercial: '£18,000 – £85,000+ / project'
+                }
+            };
+
+            if (rates[service] && rates[service][scale]) {
+                output.textContent = rates[service][scale];
+            }
+        }
+
+        // ---------------- 3. MOBILE MENU TOGGLE ----------------
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // ---------------- 4. LOGIN MODAL CONTROLS ----------------
+        let activeLoginRole = 'Property / Project Client';
+
+        function openLoginModal() {
+            const modal = document.getElementById('login-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLoginModal() {
+            const modal = document.getElementById('login-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.getElementById('login-status-msg').classList.add('hidden');
+        }
+
+        function switchLoginRole(role) {
+            activeLoginRole = role;
+            document.getElementById('login-role-label').textContent = role;
+
+            const tabClient = document.getElementById('tab-client');
+            const tabManager = document.getElementById('tab-manager');
+
+            if (role === 'Property / Project Client') {
+                tabClient.className = 'py-2.5 px-2 text-xs font-bold rounded-lg bg-white text-andd-navy shadow-sm transition cursor-pointer';
+                tabManager.className = 'py-2.5 px-2 text-xs font-bold rounded-lg text-slate-500 hover:text-slate-800 transition cursor-pointer';
+            } else {
+                tabManager.className = 'py-2.5 px-2 text-xs font-bold rounded-lg bg-white text-andd-navy shadow-sm transition cursor-pointer';
+                tabClient.className = 'py-2.5 px-2 text-xs font-bold rounded-lg text-slate-500 hover:text-slate-800 transition cursor-pointer';
+            }
+        }
+
+        function handleLoginSubmit(event) {
+            event.preventDefault();
+            const email = document.getElementById('login-email').value;
+            const statusBox = document.getElementById('login-status-msg');
+            statusBox.classList.remove('hidden');
+            statusBox.innerHTML = `Verifying <strong>${activeLoginRole}</strong> credentials for <em>${email}</em> via ANDD Edinburgh Server...`;
+            
+            setTimeout(() => {
+                statusBox.innerHTML = `Authenticated! Loading your live <strong>ANDD UK ${activeLoginRole} Workspace</strong> &amp; GPS Fleet Schedule...`;
+            }, 1100);
+        }
+
+        document.getElementById('login-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLoginModal();
+            }
+        });
+
+        // ---------------- 5. UK QUOTE FORM INTERACTION ----------------
+        function preselectService(serviceName) {
+            const selectEl = document.getElementById('service-type');
+            if (selectEl) {
+                selectEl.value = serviceName;
+            }
+        }
+
+        function handleQuoteSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('client-name').value;
+            const service = document.getElementById('service-type').value;
+            const randomRef = 'ANDD-UK-' + Math.floor(100000 + Math.random() * 900000);
+
+            document.getElementById('confirm-name').textContent = name;
+            document.getElementById('confirm-service').textContent = service;
+            document.getElementById('confirm-ref').textContent = randomRef;
+
+            document.getElementById('quote-form').classList.add('hidden');
+            document.getElementById('quote-confirmation').classList.remove('hidden');
+        }
+
+        function resetQuoteForm() {
+            document.getElementById('quote-form').reset();
+            document.getElementById('quote-confirmation').classList.add('hidden');
+            document.getElementById('quote-form').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
